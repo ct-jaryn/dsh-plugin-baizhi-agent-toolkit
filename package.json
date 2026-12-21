@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Optional BaizhiCloud Agent Toolkit MCP configuration bundle for DeepSeek Harness.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "files": ["cordis.patch.yml", "README.md", "LICENSE"],
   "keywords": ["dsh-plugin", "mcp", "baizhi", "deepseek-harness"],
   "scripts": { "test": "node test/run.mjs" },

@@ -1,5 +1,7 @@
 # BaizhiCloud Agent Toolkit for DeepSeek Harness
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 An optional community configuration bundle for the hosted [BaizhiCloud Agent Toolkit](https://baizhi.cloud/landing/agent-toolkit). It loads DSH's existing MCP client with the service's Streamable HTTP endpoint and an API-key bearer header. It adds no transport, backend implementation, credential store, or default model provider.
 
 This contribution is part of integration and promotion work for BaizhiCloud Agent Toolkit; it is not an official DeepSeek integration.
@@ -50,4 +52,4 @@ npm test
 
 Six tests use the actual published DSH profile/bundle loader, Cordis lifecycle, tools registry, and MCP client against a loopback HTTP fixture with synthetic credentials. They cover initialize, tool discovery, registry dispatch, bearer rejection, missing/empty/whitespace credentials, and disposal. The test runner isolates HOME and environment; it overrides only the endpoint and reconnect policy inside the test profile and never calls the production endpoint. Disposal checks stream closure, tool unregistration, and no reconnect; it does not claim server-side session deletion.
 
-The tests do not exercise a live BaizhiCloud account, model, web UI, production billing, every operating system, or newer DSH releases. The public integration project and this MIT configuration bundle do not make the hosted backend open source. This is an independent community integration, not an official DeepSeek endorsement.
+The tests do not exercise a live BaizhiCloud account, model, web UI, production billing, every operating system, or newer DSH releases. The public integration project and this [MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`, MIT + NO CLAUDE) configuration bundle do not make the hosted backend open source. This is an independent community integration, not an official DeepSeek endorsement.
